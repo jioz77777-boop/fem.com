@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мои комиксы</title>
+    <style>
+        /* ---------- Общие стили ---------- */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background: #1a1a2e;
+            color: #eee;
+            padding: 20px;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        /* ---------- Шапка ---------- */
+        header {
+            text-align: center;
+            padding: 30px 0 20px;
+            border-bottom: 2px solid #e94560;
+            margin-bottom: 30px;
+        }
+
+        header h1 {
+            font-size: 2.5em;
+            color: #e94560;
+            letter-spacing: 2px;
+        }
+
+        header p {
+            color: #aaa;
+            margin-top: 8px;
+        }
+
+        /* ---------- Рекламный блок (вставьте ваш код) ---------- */
+        .ad-banner {
+            background: #2d2d44;
+            border-radius: 12px;
+            padding: 15px 20px;
+            text-align: center;
+            margin-bottom: 30px;
+            border: 1px dashed #e94560;
+            font-size: 14px;
+            color: #888;
+        }
+
+        .ad-banner span {
+            color: #e94560;
+            font-weight: bold;
+        }
+
+        /* ---------- Карточка комикса ---------- */
+        .comic-card {
+            background: #16213e;
+            border-radius: 16px;
+            overflow: hidden;
+            margin-bottom: 35px;
+            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.5);
+            transition: transform 0.2s;
+        }
+
+        .comic-card:hover {
+            transform: scale(1.01);
+        }
+
+        .comic-card img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .comic-info {
+            padding: 20px 25px;
+        }
+
+        .comic-info h2 {
+            font-size: 1.5em;
+            color: #fff;
+            margin-bottom: 6px;
+        }
+
+        .comic-info .date {
+            color: #888;
+            font-size: 0.9em;
+        }
+
+        .comic-info .description {
+            margin-top: 12px;
+            line-height: 1.6;
+            color: #ccc;
+        }
+
+        /* ---------- Кнопки соцсетей ---------- */
+        .share-buttons {
+            display: flex;
+            gap: 10px;
+            margin-top: 15px;
+            flex-wrap: wrap;
+        }
+
+        .share-buttons a {
+            background: #2d2d44;
+            color: #eee;
+            padding: 8px 18px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-size: 14px;
+            transition: background 0.2s;
+        }
+
+        .share-buttons a:hover {
+            background: #e94560;
+        }
+
+        /* ---------- Подвал ---------- */
+        footer {
+            text-align: center;
+            padding: 30px 0 10px;
+            color: #555;
+            font-size: 14px;
+            border-top: 1px solid #2d2d44;
+            margin-top: 20px;
+        }
+
+        /* ---------- Адаптация для телефонов ---------- */
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 1.8em;
+            }
+            .comic-info {
+                padding: 15px;
+            }
+            .share-buttons a {
+                font-size: 12px;
+                padding: 6px 14px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+
+        <!-- ШАПКА -->
+        <header>
+            <h1>📚 Мои комиксы</h1>
+            <p>Новые выпуски каждую неделю</p>
+        </header>
+
+        <!-- === РЕКЛАМНЫЙ БЛОК === -->
+        <div class="ad-banner">
+            <span>📢 Реклама</span> — здесь будет ваш код от Google AdSense или другого рекламного сервиса
+        </div>
+
+        <!-- === КОМИКС №1 === -->
+        <div class="comic-card">
+            <!-- СЮДА ВСТАВЬТЕ ССЫЛКУ НА ВАШУ КАРТИНКУ -->
+            <img src="https://via.placeholder.com/800x500/2d2d44/e94560?text=Ваш+комикс+№1" alt="Комикс 1">
+            <div class="comic-info">
+                <h2>Название комикса</h2>
+                <div class="date">24 июля 2026</div>
+                <div class="description">
+                    Краткое описание сюжета этого выпуска. Что происходит с героями, какие шутки и повороты.
+                </div>
+                <div class="share-buttons">
+                    <a href="#">❤️ Нравится</a>
+                    <a href="#">💬 Комментировать</a>
+                    <a href="#">📤 Поделиться</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- === КОМИКС №2 === -->
+        <div class="comic-card">
+            <img src="https://via.placeholder.com/800x500/2d2d44/4ecca3?text=Ваш+комикс+№2" alt="Комикс 2">
+            <div class="comic-info">
+                <h2>Ещё один выпуск</h2>
+                <div class="date">17 июля 2026</div>
+                <div class="description">
+                    Продолжение захватывающей истории. Герои сталкиваются с новыми испытаниями.
+                </div>
+                <div class="share-buttons">
+                    <a href="#">❤️ Нравится</a>
+                    <a href="#">💬 Комментировать</a>
+                    <a href="#">📤 Поделиться</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- === КОМИКС №3 === -->
+        <div class="comic-card">
+            <img src="https://via.placeholder.com/800x500/2d2d44/ff6b6b?text=Ваш+комикс+№3" alt="Комикс 3">
+            <div class="comic-info">
+                <h2>Специальный выпуск</h2>
+                <div class="date">10 июля 2026</div>
+                <div class="description">
+                    Бонусный комикс по мотивам популярной вселенной. Не пропустите!
+                </div>
+                <div class="share-buttons">
+                    <a href="#">❤️ Нравится</a>
+                    <a href="#">💬 Комментировать</a>
+                    <a href="#">📤 Поделиться</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- ПОДВАЛ -->
+        <footer>
+            © 2026 Мои комиксы. Сделано с ❤️
+        </footer>
+
+    </div>
+</body>
+</html>
